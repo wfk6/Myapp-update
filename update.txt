@@ -1,0 +1,4 @@
+SHOW=true
+TITLE=تحديث جديد 🔥
+MESSAGE=حمل النسخة الجديدة الآن
+LINK=https://t.me/cc4cc0
